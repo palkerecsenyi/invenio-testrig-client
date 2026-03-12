@@ -1,0 +1,587 @@
+ Image redis:7 Pulling 
+ Image opensearchproject/opensearch:3.9.0 Pulling 
+ Image rabbitmq:3-management Pulling 
+ 817018563f08 Pulling fs layer 0B
+ fb36845717af Pulling fs layer 0B
+ a13218a43344 Pulling fs layer 0B
+ dcadfd589ed7 Pulling fs layer 0B
+ 3ed90300cc1a Pulling fs layer 0B
+ b1dd3d113aab Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 20043066d3d5 Pulling fs layer 0B
+ 3fadc669ef11 Pulling fs layer 0B
+ d686b50ce172 Pulling fs layer 0B
+ 7084ac8f4ab6 Pulling fs layer 0B
+ f4e7f62f4b80 Pulling fs layer 0B
+ beb0d870d438 Pulling fs layer 0B
+ 5e1c03b67a78 Pulling fs layer 0B
+ d63c4408fdb7 Pulling fs layer 0B
+ 14e6209d5fa8 Pulling fs layer 0B
+ efa05c660812 Pulling fs layer 0B
+ b14c48cb507d Pulling fs layer 0B
+ 46f4de2e4236 Pulling fs layer 0B
+ 4f4fb700ef54 Pulling fs layer 0B
+ 9d1f594c66dc Pulling fs layer 0B
+ e5604524ac8c Pulling fs layer 0B
+ fe7bbed45059 Pulling fs layer 0B
+ 0189f02e683f Pulling fs layer 0B
+ d686b50ce172 Downloading 2.097MB
+ 4f4fb700ef54 Already exists 0B
+ fb36845717af Download complete 0B
+ 4f4fb700ef54 Already exists 0B
+ 817018563f08 Download complete 0B
+ b14c48cb507d Downloading 3.146MB
+ beb0d870d438 Download complete 0B
+ fe7bbed45059 Download complete 0B
+ 46f4de2e4236 Downloading 1.049MB
+ 3ed90300cc1a Download complete 0B
+ 9d1f594c66dc Download complete 0B
+ 14e6209d5fa8 Download complete 0B
+ e5604524ac8c Download complete 0B
+ 20043066d3d5 Downloading 2.097MB
+ 3fadc669ef11 Downloading 2.097MB
+ 7084ac8f4ab6 Downloading 2.097MB
+ a13218a43344 Downloading 2.097MB
+ b1dd3d113aab Downloading 2.097MB
+ 0189f02e683f Downloading 1.049MB
+ dcadfd589ed7 Download complete 0B
+ 5e1c03b67a78 Download complete 0B
+ d63c4408fdb7 Downloading 2.097MB
+ d686b50ce172 Downloading 7.34MB
+ f4e7f62f4b80 Download complete 0B
+ efa05c660812 Download complete 0B
+ 7084ac8f4ab6 Downloading 7.34MB
+ d63c4408fdb7 Downloading 7.34MB
+ a13218a43344 Downloading 7.34MB
+ b1dd3d113aab Downloading 7.34MB
+ 971ecd1c75ec Download complete 0B
+ 46f4de2e4236 Downloading 6.291MB
+ 7ec4c696b8bb Download complete 0B
+ 0189f02e683f Download complete 0B
+ b14c48cb507d Downloading 8.389MB
+ d686b50ce172 Download complete 0B
+ 16ef6b12768c Downloading 1.049MB
+ 20043066d3d5 Downloading 7.34MB
+ 3fadc669ef11 Downloading 7.34MB
+ b1dd3d113aab Downloading 15.73MB
+ b14c48cb507d Downloading 16.78MB
+ 46f4de2e4236 Downloading 15.73MB
+ d63c4408fdb7 Downloading 16.78MB
+ 592e13125349 Download complete 0B
+ a13218a43344 Downloading 15.36MB
+ 16ef6b12768c Download complete 0B
+ 20043066d3d5 Downloading 15.73MB
+ 3fadc669ef11 Downloading 15.73MB
+ 7084ac8f4ab6 Download complete 0B
+ b14c48cb507d Downloading 26.21MB
+ 46f4de2e4236 Downloading 26.21MB
+ d63c4408fdb7 Download complete 0B
+ 20043066d3d5 Downloading 27.26MB
+ 3fadc669ef11 Downloading 27.26MB
+ a13218a43344 Download complete 0B
+ b1dd3d113aab Downloading 27.26MB
+ b14c48cb507d Downloading 38.8MB
+ b1dd3d113aab Download complete 0B
+ 20043066d3d5 Download complete 0B
+ 3fadc669ef11 Downloading 40.89MB
+ 46f4de2e4236 Downloading 38.8MB
+ b1dd3d113aab Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 3fadc669ef11 Download complete 0B
+ b14c48cb507d Downloading 52.43MB
+ 46f4de2e4236 Downloading 53.48MB
+ b1dd3d113aab Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 71.3MB
+ b14c48cb507d Download complete 0B
+ b1dd3d113aab Extracting 1B
+ b14c48cb507d Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 89.13MB
+ b1dd3d113aab Extracting 1B
+ b14c48cb507d Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 109.1MB
+ b1dd3d113aab Extracting 1B
+ b14c48cb507d Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 130MB
+ b14c48cb507d Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 149.9MB
+ b1dd3d113aab Extracting 1B
+ b14c48cb507d Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 166.7MB
+ b14c48cb507d Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 186.6MB
+ b14c48cb507d Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 204.5MB
+ b14c48cb507d Extracting 1B
+ b1dd3d113aab Extracting 1B
+ 20043066d3d5 Extracting 1B
+ 46f4de2e4236 Downloading 223.3MB
+ b1dd3d113aab Extracting 1B
+ 20043066d3d5 Extracting 1B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 240.1MB
+ b1dd3d113aab Extracting 2B
+ 20043066d3d5 Extracting 2B
+ b14c48cb507d Extracting 1B
+ 46f4de2e4236 Downloading 260MB
+ b14c48cb507d Extracting 1B
+ b1dd3d113aab Extracting 2B
+ 20043066d3d5 Extracting 2B
+ 46f4de2e4236 Downloading 276.8MB
+ b14c48cb507d Extracting 2B
+ 20043066d3d5 Extracting 2B
+ b1dd3d113aab Extracting 2B
+ 46f4de2e4236 Downloading 295.7MB
+ b14c48cb507d Extracting 2B
+ b1dd3d113aab Extracting 2B
+ 20043066d3d5 Extracting 2B
+ 46f4de2e4236 Downloading 314.6MB
+ b1dd3d113aab Extracting 2B
+ b14c48cb507d Extracting 2B
+ 20043066d3d5 Extracting 2B
+ 46f4de2e4236 Downloading 331.4MB
+ b14c48cb507d Extracting 2B
+ b1dd3d113aab Extracting 2B
+ 20043066d3d5 Extracting 2B
+ 46f4de2e4236 Downloading 346MB
+ b14c48cb507d Extracting 2B
+ b1dd3d113aab Extracting 2B
+ 20043066d3d5 Pull complete 0B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 362.8MB
+ fb36845717af Extracting 1B
+ dcadfd589ed7 Pull complete 0B
+ b14c48cb507d Extracting 2B
+ a13218a43344 Extracting 1B
+ b1dd3d113aab Pull complete 0B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 380.6MB
+ fb36845717af Pull complete 0B
+ a13218a43344 Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 402.7MB
+ a13218a43344 Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 419.4MB
+ a13218a43344 Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 438.3MB
+ a13218a43344 Extracting 1B
+ b14c48cb507d Extracting 2B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 460.3MB
+ a13218a43344 Pull complete 0B
+ b14c48cb507d Extracting 3B
+ 3fadc669ef11 Extracting 1B
+ 4f4fb700ef54 Pull complete 0B
+ 817018563f08 Pull complete 0B
+ 3ed90300cc1a Pull complete 0B
+ 46f4de2e4236 Downloading 478.2MB
+ Image redis:7 Pulled 
+ b14c48cb507d Extracting 3B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 498.1MB
+ 3fadc669ef11 Extracting 1B
+ b14c48cb507d Extracting 3B
+ 46f4de2e4236 Downloading 521.1MB
+ b14c48cb507d Extracting 3B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 545.3MB
+ b14c48cb507d Extracting 3B
+ 3fadc669ef11 Extracting 1B
+ 46f4de2e4236 Downloading 568.3MB
+ b14c48cb507d Extracting 3B
+ 3fadc669ef11 Extracting 2B
+ 46f4de2e4236 Downloading 592.4MB
+ b14c48cb507d Extracting 3B
+ 7084ac8f4ab6 Extracting 1B
+ 3fadc669ef11 Pull complete 0B
+ 46f4de2e4236 Downloading 617.6MB
+ b14c48cb507d Extracting 3B
+ 7084ac8f4ab6 Extracting 1B
+ 46f4de2e4236 Downloading 641.7MB
+ beb0d870d438 Extracting 1B
+ b14c48cb507d Extracting 3B
+ 7084ac8f4ab6 Pull complete 0B
+ d63c4408fdb7 Extracting 1B
+ 46f4de2e4236 Downloading 665.8MB
+ beb0d870d438 Pull complete 0B
+ b14c48cb507d Extracting 3B
+ d63c4408fdb7 Extracting 1B
+ 46f4de2e4236 Downloading 688.9MB
+ b14c48cb507d Extracting 4B
+ d63c4408fdb7 Extracting 1B
+ 46f4de2e4236 Downloading 710.9MB
+ 0189f02e683f Extracting 1B
+ d63c4408fdb7 Extracting 1B
+ b14c48cb507d Pull complete 0B
+ 46f4de2e4236 Downloading 733MB
+ d63c4408fdb7 Extracting 1B
+ 0189f02e683f Extracting 1B
+ 46f4de2e4236 Downloading 752.9MB
+ 0189f02e683f Extracting 1B
+ d63c4408fdb7 Extracting 1B
+ 46f4de2e4236 Downloading 775.9MB
+ fe7bbed45059 Pull complete 0B
+ 0189f02e683f Pull complete 0B
+ d63c4408fdb7 Extracting 1B
+ 46f4de2e4236 Downloading 802.2MB
+ d63c4408fdb7 Extracting 1B
+ 46f4de2e4236 Downloading 830.5MB
+ d63c4408fdb7 Pull complete 0B
+ 46f4de2e4236 Downloading 854.6MB
+ 14e6209d5fa8 Pull complete 0B
+ 5e1c03b67a78 Pull complete 0B
+ f4e7f62f4b80 Pull complete 0B
+ efa05c660812 Pull complete 0B
+ d686b50ce172 Extracting 1B
+ 46f4de2e4236 Downloading 878.7MB
+ d686b50ce172 Extracting 1B
+ 46f4de2e4236 Downloading 907MB
+ d686b50ce172 Extracting 1B
+ 46f4de2e4236 Downloading 932.2MB
+ d686b50ce172 Extracting 1B
+ 46f4de2e4236 Downloading 957.3MB
+ d686b50ce172 Extracting 1B
+ d686b50ce172 Pull complete 0B
+ Image rabbitmq:3-management Pulled 
+ 46f4de2e4236 Downloading 985.7MB
+ 46f4de2e4236 Downloading 1.015GB
+ 46f4de2e4236 Downloading 1.051GB
+ 46f4de2e4236 Downloading 1.087GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Downloading 1.1GB
+ 46f4de2e4236 Download complete 0B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 1B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 2B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 3B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 4B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 5B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 6B
+ 46f4de2e4236 Extracting 7B
+ 46f4de2e4236 Extracting 7B
+ 46f4de2e4236 Extracting 7B
+ 46f4de2e4236 Extracting 7B
+ 4f4fb700ef54 Pull complete 0B
+ 9d1f594c66dc Pull complete 0B
+ e5604524ac8c Pull complete 0B
+ 46f4de2e4236 Pull complete 0B
+ Image opensearchproject/opensearch:3.9.0 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-rabbitmq-1 Creating 
+ Container docker_services_cli-redis-1 Creating 
+ Container docker_services_cli-opensearch-1 Creating 
+ Container docker_services_cli-redis-1 Created 
+ Container docker_services_cli-rabbitmq-1 Created 
+ Container docker_services_cli-opensearch-1 Created 
+ Container docker_services_cli-redis-1 Starting 
+ Container docker_services_cli-rabbitmq-1 Starting 
+ Container docker_services_cli-opensearch-1 Starting 
+ Container docker_services_cli-redis-1 Started 
+ Container docker_services_cli-opensearch-1 Started 
+ Container docker_services_cli-rabbitmq-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched
+configfile: pyproject.toml
+testpaths: tests, invenio_indexer
+plugins: github-actions-annotate-failures-0.4.2, black-0.6.0, isort-4.0.0, invenio-4.1.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, platformdirs-4.14.9, pycodestyle-2.5.0
+collected 97 items
+
+tests/conftest.py ...                                                    [  3%]
+tests/data/__init__.py ...                                               [  6%]
+tests/data/os-v1/__init__.py ...                                         [  9%]
+tests/data/os-v2/__init__.py ...                                         [ 12%]
+tests/data/v7/__init__.py ...                                            [ 15%]
+tests/demo/__init__.py ...                                               [ 18%]
+tests/demo/json_resolver.py ...                                          [ 21%]
+tests/test_api.py ....::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=463::nested transaction already deassociated from connection
+.::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+.::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+.::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+.::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+.....::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+...::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+.::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+.                                     [ 40%]
+tests/test_cli.py ....::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/sqlalchemy/sql/crud.py,line=115::unclosed database in <sqlite3.Connection object at 0x764ff30fcd60>
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/sqlalchemy/sql/crud.py,line=115::unclosed database in <sqlite3.Connection object at 0x764ff2f527a0>
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+::warning file=workdir/tests/invenio-indexer/patched/invenio_indexer/cli.py,line=113::Query.values() is deprecated and will be removed in a future release.  Please use Query.with_entities() (deprecated since: 1.4)
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=463::nested transaction already deassociated from connection
+::warning file=workdir/tests/invenio-indexer/patched/invenio_indexer/cli.py,line=113::Query.values() is deprecated and will be removed in a future release.  Please use Query.with_entities() (deprecated since: 1.4)
+.                                                  [ 45%]
+tests/test_invenio_indexer.py .....::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+.::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+                                     [ 51%]
+tests/test_registry.py ...                                               [ 54%]
+tests/test_tasks.py .....                                                [ 59%]
+tests/test_utils.py ........                                             [ 68%]
+invenio_indexer/__init__.py ....::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py,line=302::nested transaction already deassociated from connection
+                                         [ 72%]
+invenio_indexer/api.py .::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py,line=427::unclosed database in <sqlite3.Connection object at 0x764ff2eb3e20>
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py,line=427::unclosed database in <sqlite3.Connection object at 0x764ff2dc8f40>
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py,line=427::unclosed database in <sqlite3.Connection object at 0x764ff2eb1120>
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py,line=427::unclosed database in <sqlite3.Connection object at 0x764ff2dc85e0>
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py,line=427::unclosed database in <sqlite3.Connection object at 0x764ff2dcaa70>
+::warning file=workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py,line=427::unclosed database in <sqlite3.Connection object at 0x764ff2dca2f0>
+..                                               [ 75%]
+invenio_indexer/cli.py ...                                               [ 78%]
+invenio_indexer/config.py ...                                            [ 81%]
+invenio_indexer/ext.py ...                                               [ 84%]
+invenio_indexer/proxies.py ...                                           [ 87%]
+invenio_indexer/registry.py ...                                          [ 90%]
+invenio_indexer/signals.py ...                                           [ 93%]
+invenio_indexer/tasks.py ...                                             [ 96%]
+invenio_indexer/utils.py ...                                             [100%]
+
+=============================== warnings summary ===============================
+tests/test_api.py: 8 warnings
+tests/test_cli.py: 1 warning
+tests/test_invenio_indexer.py: 2 warnings
+invenio_indexer/__init__.py: 1 warning
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py:302: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+
+tests/test_api.py::test_delete_action
+tests/test_cli.py::test_reindex
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/invenio_records/api.py:463: SAWarning: nested transaction already deassociated from connection
+    with db.session.begin_nested():
+
+tests/test_cli.py::test_reindex
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/sqlalchemy/sql/crud.py:115: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30fcd60>
+    def _get_crud_params(
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_cli.py::test_reindex
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/sqlalchemy/sql/crud.py:115: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2f527a0>
+    def _get_crud_params(
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+tests/test_cli.py::test_reindex
+tests/test_cli.py::test_reindex
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/invenio_indexer/cli.py:113: SADeprecationWarning: Query.values() is deprecated and will be removed in a future release.  Please use Query.with_entities() (deprecated since: 1.4)
+    .values(PersistentIdentifier.object_uuid)
+
+invenio_indexer/api.py::PYDOCSTYLE
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py:427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2eb3e20>
+    compile(src, filename, 'exec')
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+invenio_indexer/api.py::PYDOCSTYLE
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py:427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2dc8f40>
+    compile(src, filename, 'exec')
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+invenio_indexer/api.py::PYDOCSTYLE
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py:427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2eb1120>
+    compile(src, filename, 'exec')
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+invenio_indexer/api.py::PYDOCSTYLE
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py:427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2dc85e0>
+    compile(src, filename, 'exec')
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+invenio_indexer/api.py::PYDOCSTYLE
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py:427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2dcaa70>
+    compile(src, filename, 'exec')
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+invenio_indexer/api.py::PYDOCSTYLE
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/pydocstyle/parser.py:427: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2dca2f0>
+    compile(src, filename, 'exec')
+  Enable tracemalloc to get traceback where the object was allocated.
+  See https://docs.pytest.org/en/stable/how-to/capture-warnings.html#resource-warnings for more info.
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/artifacts/invenio-indexer/patched_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name                          Stmts   Miss  Cover   Missing
+-----------------------------------------------------------
+invenio_indexer/__init__.py       4      0   100%
+invenio_indexer/api.py          178     22    88%   101, 111, 113-122, 154, 190-195, 233-242, 256-257, 393-394, 454
+invenio_indexer/cli.py           82      3    96%   21, 30, 77
+invenio_indexer/config.py        21      0   100%
+invenio_indexer/ext.py           26      0   100%
+invenio_indexer/proxies.py        7      0   100%
+invenio_indexer/registry.py      16      0   100%
+invenio_indexer/signals.py       16      0   100%
+invenio_indexer/tasks.py         21      3    86%   24, 39, 54
+invenio_indexer/utils.py         26      0   100%
+-----------------------------------------------------------
+TOTAL                           397     28    93%
+======================= 97 passed, 24 warnings in 8.12s ========================
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff3102a70>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff31a2c50>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff303ff10>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30fef20>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30ffe20>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff31027a0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff303cf40>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2f507c0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30ff010>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff303c7c0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30fff10>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2eb1210>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2eb27a0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30fc040>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30fe6b0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2eb34c0>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2fbdc60>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff30fdd50>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff303d300>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-indexer/patched/.venv/lib/python3.14/site-packages/_pytest/unraisableexception.py:33: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x764ff2eb2980>
+  gc.collect()
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+ Container docker_services_cli-rabbitmq-1 Stopping 
+ Container docker_services_cli-redis-1 Stopping 
+ Container docker_services_cli-opensearch-1 Stopping 
+ Container docker_services_cli-redis-1 Stopped 
+ Container docker_services_cli-redis-1 Removing 
+ Container docker_services_cli-redis-1 Removed 
+ Container docker_services_cli-opensearch-1 Stopped 
+ Container docker_services_cli-opensearch-1 Removing 
+ Container docker_services_cli-opensearch-1 Removed 
+ Container docker_services_cli-rabbitmq-1 Stopped 
+ Container docker_services_cli-rabbitmq-1 Removing 
+ Container docker_services_cli-rabbitmq-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

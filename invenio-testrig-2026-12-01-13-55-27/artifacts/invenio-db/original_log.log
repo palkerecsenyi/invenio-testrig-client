@@ -1,0 +1,231 @@
+ Image postgres:18 Pulling 
+ 40748add9f4f Pulling fs layer 0B
+ 7cb67b3b537a Pulling fs layer 0B
+ 84a852dae169 Pulling fs layer 0B
+ 7fe3468bf416 Pulling fs layer 0B
+ 8e4857f35fce Pulling fs layer 0B
+ 0afa8bd0fe3a Pulling fs layer 0B
+ 0f12a37b90bb Pulling fs layer 0B
+ edf2405c6afe Pulling fs layer 0B
+ c1436cf65049 Pulling fs layer 0B
+ 1c59edd7eb40 Pulling fs layer 0B
+ a1361b767ece Pulling fs layer 0B
+ 61061a425fb0 Pulling fs layer 0B
+ 7cb67b3b537a Download complete 0B
+ 84a852dae169 Download complete 0B
+ 8e4857f35fce Download complete 0B
+ 0afa8bd0fe3a Download complete 0B
+ c1436cf65049 Download complete 0B
+ 1c59edd7eb40 Download complete 0B
+ 61061a425fb0 Download complete 0B
+ 40748add9f4f Downloading 17.83MB
+ 7fe3468bf416 Download complete 0B
+ 0f12a37b90bb Downloading 3.146MB
+ a1361b767ece Downloading 5.243MB
+ 40748add9f4f Downloading 29.84MB
+ 0f12a37b90bb Downloading 6.443MB
+ edf2405c6afe Downloading 1.049MB
+ a1361b767ece Downloading 8.204MB
+ 40748add9f4f Downloading 29.84MB
+ 0f12a37b90bb Downloading 6.443MB
+ edf2405c6afe Downloading 1.049MB
+ a1361b767ece Downloading 8.204MB
+ 40748add9f4f Download complete 0B
+ 0f12a37b90bb Download complete 0B
+ edf2405c6afe Downloading 6.291MB
+ a1361b767ece Download complete 0B
+ 3c65b9afb00e Downloading 6.319MB
+ 40748add9f4f Extracting 1B
+ 59e8b6ceb028 Download complete 0B
+ edf2405c6afe Downloading 7.34MB
+ 3c65b9afb00e Download complete 0B
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Downloading 9.437MB
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Downloading 11.53MB
+ 40748add9f4f Extracting 1B
+ edf2405c6afe Downloading 13.63MB
+ 8e4857f35fce Extracting 1B
+ 40748add9f4f Pull complete 0B
+ 0f12a37b90bb Extracting 1B
+ edf2405c6afe Downloading 15.73MB
+ 8e4857f35fce Pull complete 0B
+ c1436cf65049 Pull complete 0B
+ 0f12a37b90bb Pull complete 0B
+ a1361b767ece Extracting 1B
+ edf2405c6afe Downloading 17.83MB
+ a1361b767ece Extracting 1B
+ edf2405c6afe Downloading 19.92MB
+ 84a852dae169 Pull complete 0B
+ 0afa8bd0fe3a Pull complete 0B
+ 7fe3468bf416 Pull complete 0B
+ a1361b767ece Pull complete 0B
+ edf2405c6afe Downloading 22.02MB
+ edf2405c6afe Downloading 24.12MB
+ edf2405c6afe Downloading 25.17MB
+ edf2405c6afe Downloading 27.26MB
+ edf2405c6afe Downloading 29.36MB
+ edf2405c6afe Downloading 31.46MB
+ edf2405c6afe Downloading 33.55MB
+ edf2405c6afe Downloading 35.65MB
+ edf2405c6afe Downloading 37.75MB
+ edf2405c6afe Downloading 39.85MB
+ edf2405c6afe Downloading 41.94MB
+ edf2405c6afe Downloading 42.99MB
+ edf2405c6afe Downloading 45.09MB
+ edf2405c6afe Downloading 47.19MB
+ edf2405c6afe Downloading 49.28MB
+ edf2405c6afe Downloading 51.38MB
+ edf2405c6afe Downloading 53.48MB
+ edf2405c6afe Downloading 55.57MB
+ edf2405c6afe Downloading 57.67MB
+ edf2405c6afe Downloading 59.77MB
+ edf2405c6afe Downloading 60.82MB
+ edf2405c6afe Downloading 62.91MB
+ edf2405c6afe Downloading 65.01MB
+ edf2405c6afe Downloading 67.11MB
+ edf2405c6afe Downloading 69.21MB
+ edf2405c6afe Downloading 71.3MB
+ edf2405c6afe Downloading 73.4MB
+ edf2405c6afe Downloading 75.5MB
+ edf2405c6afe Downloading 76.55MB
+ edf2405c6afe Downloading 78.64MB
+ edf2405c6afe Downloading 80.74MB
+ edf2405c6afe Downloading 82.84MB
+ edf2405c6afe Downloading 84.93MB
+ edf2405c6afe Downloading 87.03MB
+ edf2405c6afe Downloading 89.13MB
+ edf2405c6afe Downloading 91.23MB
+ edf2405c6afe Downloading 92.27MB
+ edf2405c6afe Downloading 94.37MB
+ edf2405c6afe Downloading 96.47MB
+ edf2405c6afe Downloading 98.57MB
+ edf2405c6afe Downloading 100.7MB
+ edf2405c6afe Downloading 102.8MB
+ edf2405c6afe Downloading 104.9MB
+ edf2405c6afe Downloading 107MB
+ edf2405c6afe Downloading 109.1MB
+ edf2405c6afe Downloading 110.1MB
+ edf2405c6afe Downloading 112.2MB
+ edf2405c6afe Downloading 114.3MB
+ edf2405c6afe Downloading 116.4MB
+ edf2405c6afe Downloading 118.5MB
+ edf2405c6afe Downloading 120.6MB
+ edf2405c6afe Downloading 121.4MB
+ edf2405c6afe Downloading 121.4MB
+ edf2405c6afe Downloading 121.4MB
+ edf2405c6afe Downloading 121.4MB
+ edf2405c6afe Downloading 121.4MB
+ edf2405c6afe Downloading 121.4MB
+ edf2405c6afe Download complete 0B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 1B
+ edf2405c6afe Extracting 2B
+ edf2405c6afe Extracting 2B
+ 7cb67b3b537a Pull complete 0B
+ 1c59edd7eb40 Pull complete 0B
+ 61061a425fb0 Pull complete 0B
+ edf2405c6afe Pull complete 0B
+ Image postgres:18 Pulled 
+ Network docker_services_cli_default Creating 
+ Network docker_services_cli_default Created 
+ Container docker_services_cli-postgresql-1 Creating 
+ Container docker_services_cli-postgresql-1 Created 
+ Container docker_services_cli-postgresql-1 Starting 
+ Container docker_services_cli-postgresql-1 Started 
+============================= test session starts ==============================
+platform linux -- Python 3.14.10, pytest-8.4.2, pluggy-1.7.0
+rootdir: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-db/original
+configfile: pyproject.toml
+testpaths: tests, invenio_db
+plugins: black-ng-0.4.1, github-actions-annotate-failures-0.4.2, isort-4.0.0, invenio-4.1.0, pydocstyle-2.4.0, cov-7.1.0, flask-1.3.0, platformdirs-4.14.9, pycodestyle-2.5.0
+collected 94 items
+
+tests/conftest.py ...                                                    [  3%]
+tests/demo/__init__.py ...                                               [  6%]
+tests/demo/child.py ...                                                  [  9%]
+tests/demo/parent.py ...                                                 [ 12%]
+tests/demo/versioned_a.py ...                                            [ 15%]
+tests/demo/versioned_b.py ...                                            [ 19%]
+tests/mocks.py ...                                                       [ 22%]
+tests/test_db.py ....::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+.::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+..::warning file=workdir/tests/invenio-db/original/tests/test_db.py,line=258::'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+..::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+                                               [ 31%]
+tests/test_lock_timeout.py ...::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+.::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+.::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+.::warning file=workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py,line=572::No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+                                        [ 38%]
+tests/test_session.py ......                                             [ 44%]
+tests/test_uow.py ....                                                   [ 48%]
+tests/test_utc.py ....                                                   [ 53%]
+tests/test_utils.py ....                                                 [ 57%]
+tests/test_versioning.py .......                                         [ 64%]
+tests/utils.py ...                                                       [ 68%]
+invenio_db/__init__.py ...                                               [ 71%]
+invenio_db/alembic/35c1075e6360_force_naming_convention.py ...           [ 74%]
+invenio_db/alembic/96e796392533_create_database_migrations.py ...        [ 77%]
+invenio_db/alembic/dbdbc1b19cf2_create_transaction_table.py ...          [ 80%]
+invenio_db/cli.py ...                                                    [ 84%]
+invenio_db/ext.py ...                                                    [ 87%]
+invenio_db/proxies.py ...                                                [ 90%]
+invenio_db/shared.py ...                                                 [ 93%]
+invenio_db/uow.py ...                                                    [ 96%]
+invenio_db/utils.py ...                                                  [100%]
+
+=============================== warnings summary ===============================
+tests/test_db.py::test_alembic
+tests/test_db.py::test_naming_convention
+tests/test_db.py::test_naming_convention
+tests/test_db.py::test_entry_points
+tests/test_db.py::test_db_create_alembic_upgrade
+tests/test_lock_timeout.py::test_alembic_lock_timeout
+tests/test_lock_timeout.py::test_alembic_lock_timeout_custom
+tests/test_lock_timeout.py::test_alembic_lock_timeout_prevents_long_waits
+tests/test_lock_timeout.py::test_alembic_lock_timeout_retry
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-db/original/.venv/lib/python3.14/site-packages/alembic/config.py:572: DeprecationWarning: No path_separator found in configuration; falling back to legacy splitting on spaces/commas for version_locations.  Consider adding path_separator=os to Alembic config.
+    util.warn_deprecated(
+
+tests/test_db.py::test_entry_points
+  /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/tests/invenio-db/original/tests/test_db.py:258: DeprecationWarning: 'isolated_filesystem' is deprecated and will be removed in Click 9.0. Use 'tempfile.TemporaryDirectory' or pytest's 'tmp_path' fixture with absolute paths instead.
+    with runner.isolated_filesystem():
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+- generated xml file: /home/runner/work/invenio-testrig-client/invenio-testrig-client/workdir/artifacts/invenio-db/original_junit.xml -
+================================ tests coverage ================================
+_______________ coverage: platform linux, python 3.14.10-final-0 _______________
+
+Name                                                            Stmts   Miss  Cover   Missing
+---------------------------------------------------------------------------------------------
+invenio_db/__init__.py                                              4      0   100%
+invenio_db/alembic/35c1075e6360_force_naming_convention.py         57      2    96%   81, 102
+invenio_db/alembic/96e796392533_create_database_migrations.py       8      0   100%
+invenio_db/alembic/dbdbc1b19cf2_create_transaction_table.py        16      0   100%
+invenio_db/cli.py                                                  59      5    92%   19, 98-101
+invenio_db/ext.py                                                 106      7    93%   80, 109, 173-182, 207-208
+invenio_db/proxies.py                                               3      0   100%
+invenio_db/shared.py                                               60     13    78%   41, 44-46, 49-50, 53-54, 61, 64-65, 107, 119
+invenio_db/uow.py                                                  79     16    80%   139-140, 144, 184, 240-255
+invenio_db/utils.py                                                71      6    92%   100-101, 118, 139-141, 148
+---------------------------------------------------------------------------------------------
+TOTAL                                                             463     49    89%
+======================= 94 passed, 10 warnings in 7.41s ========================
+ Container docker_services_cli-postgresql-1 Stopping 
+ Container docker_services_cli-postgresql-1 Stopped 
+ Container docker_services_cli-postgresql-1 Removing 
+ Container docker_services_cli-postgresql-1 Removed 
+ Network docker_services_cli_default Removing 
+ Network docker_services_cli_default Removed 

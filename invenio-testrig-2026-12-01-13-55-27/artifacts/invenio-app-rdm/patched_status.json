@@ -1,0 +1,179 @@
+{
+  "dependencies": [
+    {
+      "github_entry": {
+        "_extra": {},
+        "default_branch": null,
+        "exclude": [
+          "invenio-xrootd",
+          "invenio-swh"
+        ],
+        "extras": [
+          "tests",
+          "opensearch2",
+          "s3",
+          "devs",
+          "s3fs",
+          "oaipmh",
+          "rdf",
+          "sparql",
+          "postgresql",
+          "admin"
+        ],
+        "freeze": [
+          "setuptools<82.0.0"
+        ],
+        "include": [
+          "invenio-.*",
+          "pytest-invenio",
+          "citeproc-py-styles"
+        ],
+        "install": [],
+        "org": "inveniosoftware",
+        "package_map": {},
+        "slow_packages": {
+          "invenio-rdm-records": [
+            "tests/resources/test_iiif_image_api.py",
+            "tests/resources/test_resources_review.py",
+            "tests/services/test_rdm_service.py"
+          ]
+        },
+        "test": [
+          "./run-tests.sh"
+        ]
+      },
+      "patched_reference": {
+        "actual_version": "6.2.0",
+        "base": null,
+        "branch": null,
+        "commit": "da36b3d267f31b8cbb878510044ae3ef5376afd0",
+        "commits_from_version": [],
+        "org": "inveniosoftware",
+        "package": "invenio-records",
+        "pr": null,
+        "pr_info": null,
+        "repo": "invenio-records"
+      },
+      "patches": [
+        {
+          "actual_version": null,
+          "base": null,
+          "branch": null,
+          "commit": "a0b29c5769c5c1e333817151699252de54d2fbb1",
+          "commits_from_version": null,
+          "org": "inveniosoftware",
+          "package": "invenio-records",
+          "pr": 367,
+          "pr_info": {
+            "commits": [
+              "a0b29c5769c5c1e333817151699252de54d2fbb1"
+            ],
+            "source_branch": "relations-validation-fix",
+            "source_org": "palkerecsenyi",
+            "source_repo": "invenio-records"
+          },
+          "repo": "invenio-records",
+          "versions": []
+        }
+      ],
+      "reference": {
+        "actual_version": "6.2.0",
+        "base": null,
+        "branch": "v6.2.0",
+        "commit": "da36b3d267f31b8cbb878510044ae3ef5376afd0",
+        "commits_from_version": [],
+        "org": "inveniosoftware",
+        "package": "invenio-records",
+        "pr": null,
+        "pr_info": null,
+        "repo": "invenio-records"
+      },
+      "unpatched_reference": {
+        "actual_version": "6.2.0",
+        "base": null,
+        "branch": null,
+        "commit": "da36b3d267f31b8cbb878510044ae3ef5376afd0",
+        "commits_from_version": [],
+        "org": "inveniosoftware",
+        "package": "invenio-records",
+        "pr": null,
+        "pr_info": null,
+        "repo": "invenio-records"
+      }
+    }
+  ],
+  "package": {
+    "github_entry": {
+      "_extra": {},
+      "default_branch": null,
+      "exclude": [
+        "invenio-xrootd",
+        "invenio-swh"
+      ],
+      "extras": [
+        "tests",
+        "opensearch2",
+        "s3",
+        "devs",
+        "s3fs",
+        "oaipmh",
+        "rdf",
+        "sparql",
+        "postgresql",
+        "admin"
+      ],
+      "freeze": [
+        "setuptools<82.0.0"
+      ],
+      "include": [
+        "invenio-.*",
+        "pytest-invenio",
+        "citeproc-py-styles"
+      ],
+      "install": [],
+      "org": "inveniosoftware",
+      "package_map": {},
+      "slow_packages": {
+        "invenio-rdm-records": [
+          "tests/resources/test_iiif_image_api.py",
+          "tests/resources/test_resources_review.py",
+          "tests/services/test_rdm_service.py"
+        ]
+      },
+      "test": [
+        "./run-tests.sh"
+      ]
+    },
+    "patched_reference": null,
+    "patches": [],
+    "reference": {
+      "actual_version": "15.0.0b10.dev0",
+      "base": null,
+      "branch": "v15.0.0b10.dev0",
+      "commit": "44d9241e3ca89df3e90ebba5d9339bae1509cef7",
+      "commits_from_version": [],
+      "org": "inveniosoftware",
+      "package": "invenio-app-rdm",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-app-rdm"
+    },
+    "unpatched_reference": {
+      "actual_version": "15.0.0b10.dev0",
+      "base": null,
+      "branch": null,
+      "commit": "ce674d9a51e1561d818d0294ee1824d39a877eca",
+      "commits_from_version": [
+        "375da61203b8e7918d2fc74ead375c57be184490",
+        "ee8b7654bdbbee198b3399b83eada40240ce46ee",
+        "ce674d9a51e1561d818d0294ee1824d39a877eca"
+      ],
+      "org": "inveniosoftware",
+      "package": "invenio-app-rdm",
+      "pr": null,
+      "pr_info": null,
+      "repo": "invenio-app-rdm"
+    }
+  },
+  "status": "success"
+}
